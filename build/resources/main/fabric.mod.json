@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "discordalert",
+  "version": "1.0.0",
+  "name": "Discord Alert Mod",
+  "description": "Sends Discord alerts when players are in danger",
+  "authors": ["sarp"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.sarp.discordalert.DiscordAlertMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
